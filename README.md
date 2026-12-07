@@ -29,7 +29,7 @@ Why are customers leaving, and how much revenue is at risk?
 - Convert month-to-month customers to longer contracts by offering discounted rates or free add-on services for longer contracts.
 
 ## Dashboard Preview
-![Dashboard](dashboard/dashboardpreview.png)
+![Dashboard](dashboard/telcodashboardpreview.png)
 
 ## Repository Structure
 - `data/`: raw and cleaned datasets
